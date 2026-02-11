@@ -1,2 +1,15 @@
-# Simple-Calculator
-This is a Simple Calculator project built using Python. It performs basic arithmetic operations such as addition, subtraction, multiplication, and division based on user input.
+Simple-Calculator
+
+A simple calculator built using Python that performs basic arithmetic 
+operations like addition, subtraction, multiplication, and division.
+
+Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- User-friendly command line interface
+Technologies Used
+- Python
+
+
